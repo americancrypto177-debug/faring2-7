@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: dating-stripe-backend
+    env: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
